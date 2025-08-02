@@ -2,7 +2,7 @@
 
 A modern, real-time analytics dashboard built with React, featuring interactive charts, live data updates, and comprehensive filtering capabilities.
 
-![Dashboard Preview](https://img.shields.io/badge/React-18.2.0-blue) ![Recharts](https://img.shields.io/badge/Recharts-2.8.0-green)
+![Dashboard Preview](https://github.com/gandlapatinithin/analytics-dashboard/blob/main/screenshots/Screenshot%202025-08-02%20180941.png)
 ## 🌟 Features
 
 ### ⚡ Real-time Data Processing
