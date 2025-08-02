@@ -2,8 +2,7 @@
 
 A modern, real-time analytics dashboard built with React, featuring interactive charts, live data updates, and comprehensive filtering capabilities.
 
-![Dashboard Preview](https://img.shields.io/badge/React-18.2.0-blue) ![Recharts](https://img.shields.io/badge/Recharts-2.8.0-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
-
+![Dashboard Preview](https://img.shields.io/badge/React-18.2.0-blue) ![Recharts](https://img.shields.io/badge/Recharts-2.8.0-green)
 ## 🌟 Features
 
 ### ⚡ Real-time Data Processing
@@ -239,19 +238,5 @@ REACT_APP_MAX_DATA_POINTS=200
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
 
-- [Recharts](https://recharts.org/) for excellent charting capabilities
-- [Lucide React](https://lucide.dev/) for beautiful icons
-- React team for the amazing framework
-
-## 📞 Support
-
-For questions or issues:
-- Create an issue on GitHub
-- Check the troubleshooting section
-- Review the code documentation
-
----
-
-**Built with ❤️ and React**
+**Built By Nithin Reddy**
